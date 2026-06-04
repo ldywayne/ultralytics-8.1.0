@@ -1,0 +1,15 @@
+# bvn dataset
+path: bvn
+train: images/train
+val: images/val
+test:
+
+names:
+  0: hboy1
+  1: hgirl1
+  2: yboy1
+  3: bgirl2
+  4: wboy1
+  5: wgirl1
+  6: bboy1
+  7: wgirl2
